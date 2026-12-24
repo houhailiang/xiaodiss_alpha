@@ -1,0 +1,4 @@
+interface:
+  display_name: "小递闪送收款通知"
+  short_description: "核对近两天小递已收付订单和收款原图，在阿尔法匹配出货单并生成通知"
+  default_prompt: "用 $xiaodiss-alpha 核对近两天的小递收款，先预览匹配结果和异常。"
